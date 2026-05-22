@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jason Gerard Atmaja — Portfolio</title>
+  <meta name="description"
+    content="Jason Gerard Atmaja — CS Student, Full-Stack Developer at BINUS Semarang. Building fast, elegant digital products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;800&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@0.344.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="noise"></div>
+  <div class="cur" id="cur"></div>
+  <div class="cur-ring" id="curRing"></div>
+  <div class="trail-container" id="trailContainer"></div>
+  <button class="btn-top" id="btnTop" aria-label="Back to top">
+    <i data-lucide="arrow-up" width="16" height="16"></i>
+  </button>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="logo"><i data-lucide="code-2" width="18" height="18"></i> JGA</a>
+      <ul class="nmenu" id="nmenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nhire"><span>Hire Me</span></a>
+      <button class="nburger" id="nburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero" class="s-hero">
+    <div class="hero-bg">
+      <div class="aurora"></div>
+      <div class="nebula neb1"></div>
+      <div class="nebula neb2"></div>
+      <div class="nebula neb3"></div>
+      <div class="hb-grid"></div>
+      <canvas id="starsCanvas"></canvas>
+    </div>
+    <div class="hero-center">
+      <p class="hero-eyebrow"><span class="dot-pulse"></span> Available for Internship &amp; Collaboration</p>
+      <h1 class="hero-name">
+        <span class="hn-top scramble" data-text="Jason Gerard">Jason Gerard</span>
+        <span class="hn-bot">Atmaja<span class="hn-dot">.</span></span>
+      </h1>
+      <div class="hero-sub-line">
+        <span class="mono-caret">&gt;</span>
+        <span id="tw"></span>
+        <span class="blink">█</span>
+      </div>
+      <p class="hero-desc">CS student at <em>BINUS University Semarang</em> — I craft fast, elegant digital products
+        across web, mobile, and systems.</p>
+      <div class="hero-ctas">
+        <a href="#projects" class="cta-main"><i data-lucide="arrow-right" width="16" height="16"></i> <span>See My
+            Work</span></a>
+        <a href="#contact" class="cta-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hs-item"><span class="hs-n count-up" data-target="10" data-suffix="+">0</span><span
+            class="hs-l">Languages</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-n count-up" data-target="3" data-suffix="+">0</span><span
+            class="hs-l">Projects</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-n">∞</span><span class="hs-l">Passion</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="diag-bottom d-bg2"></div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about" class="s-about">
+    <div class="about-orb"></div>
+    <div class="wrap">
+      <div class="sec-label"><i data-lucide="user" width="13" height="13"></i> 01 / About</div>
+      <div class="about-layout rv">
+        <div class="about-left">
+          <div class="avatar-wrap">
+            <div class="av-ring"></div>
+            <div class="av-box">
+              <img src="image of me.jpeg" alt="Jason Gerard Atmaja" class="av-img" />
+            </div>
+            <div class="av-tag t1"><i data-lucide="graduation-cap" width="12" height="12"></i> BINUS CS</div>
+            <div class="av-tag t2"><i data-lucide="code" width="12" height="12"></i> Developer</div>
+            <div class="av-tag t3"><i data-lucide="map-pin" width="12" height="12"></i> Semarang</div>
+          </div>
+        </div>
+        <div class="about-right">
+          <h2 class="sec-h2">The Person<br />Behind the Code</h2>
+          <p class="ab-lead">Hi, I'm Jason — a developer passionate about building things that actually matter.</p>
+          <p class="ab-p">My journey started at <strong>SMK Negeri 2 Kota Magelang</strong>, learning to code from
+            scratch. Now I'm pushing that further at <strong>BINUS University Semarang</strong> as a Computer Science
+            student.</p>
+          <p class="ab-p">I've explored everything from low-level C/C++ to modern frameworks like Flutter and Next.js.
+            Every language teaches me a new way to think.</p>
+          <div class="ab-chips">
+            <span><i data-lucide="zap" width="12" height="12"></i> Fast Learner</span>
+            <span><i data-lucide="target" width="12" height="12"></i> Detail-Oriented</span>
+            <span><i data-lucide="users" width="12" height="12"></i> Team Player</span>
+            <span><i data-lucide="coffee" width="12" height="12"></i> Coffee-Driven</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="diag-top d-bg"></div>
+    <div class="diag-bottom d-bg"></div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section id="skills" class="s-skills">
+    <div class="wrap">
+      <div class="sec-label center"><i data-lucide="layers" width="13" height="13"></i> 02 / Skills</div>
+      <h2 class="sec-h2 center rv">Tech Arsenal</h2>
+      <p class="sec-sub center rv">10+ languages across the full stack</p>
+      <div class="skill-tabs rv">
+        <button class="stab on" data-t="web"><i data-lucide="globe" width="14" height="14"></i>
+          <span>Web</span></button>
+        <button class="stab" data-t="mobile"><i data-lucide="smartphone" width="14" height="14"></i>
+          <span>Mobile</span></button>
+        <button class="stab" data-t="sys"><i data-lucide="cpu" width="14" height="14"></i> <span>Systems</span></button>
+      </div>
+      <div class="sk-panel on" id="sk-web">
+        <div class="sk-grid">
+          <div class="skc rv2" data-pct="92">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                alt="HTML5" /></div><span>HTML5</span><span class="skc-pct">92%</span>
+          </div>
+          <div class="skc rv2" data-pct="88">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
+            </div><span>CSS3</span><span class="skc-pct">88%</span>
+          </div>
+          <div class="skc rv2" data-pct="82">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                alt="JS" /></div><span>JavaScript</span><span class="skc-pct">82%</span>
+          </div>
+          <div class="skc rv2" data-pct="78">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" />
+            </div><span>PHP</span><span class="skc-pct">78%</span>
+          </div>
+          <div class="skc rv2" data-pct="72">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+                alt="Next.js" /></div><span>Next.js</span><span class="skc-pct">72%</span>
+          </div>
+          <div class="skc rv2" data-pct="74">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                alt="Node.js" /></div><span>Node.js</span><span class="skc-pct">74%</span>
+          </div>
+        </div>
+      </div>
+      <div class="sk-panel" id="sk-mobile">
+        <div class="sk-learning-note">
+          <i data-lucide="info" width="16" height="16"></i>
+          <span>Currently under active learning and development, as I have recently started diving into Mobile
+            Development technologies.</span>
+        </div>
+        <div class="sk-grid">
+          <div class="skc rv2" data-pct="45">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+                alt="Flutter" /></div><span>Flutter</span><span class="skc-pct">45%</span>
+          </div>
+          <div class="skc rv2" data-pct="40">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" />
+            </div><span>Dart</span><span class="skc-pct">40%</span>
+          </div>
+        </div>
+      </div>
+      <div class="sk-panel" id="sk-sys">
+        <div class="sk-grid">
+          <div class="skc rv2" data-pct="70">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" /></div>
+            <span>C</span><span class="skc-pct">70%</span>
+          </div>
+          <div class="skc rv2" data-pct="68">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+                alt="C++" /></div><span>C++</span><span class="skc-pct">68%</span>
+          </div>
+          <div class="skc rv2" data-pct="65">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" />
+            </div><span>C#</span><span class="skc-pct">65%</span>
+          </div>
+          <div class="skc rv2" data-pct="72">
+            <div class="ring-wrap"><svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-fg" cx="32" cy="32" r="26" />
+              </svg><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+            </div><span>Java</span><span class="skc-pct">72%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EDUCATION ═══ -->
+  <section id="education" class="s-edu">
+    <div class="edu-line"></div>
+    <div class="wrap">
+      <div class="sec-label"><i data-lucide="book-open" width="13" height="13"></i> 03 / Education</div>
+      <h2 class="sec-h2 rv">My Journey</h2>
+      <div class="edu-cards">
+
+        <!-- BINUS -->
+        <div class="edu-card rv" data-card>
+          <div class="ecard-accent binus-accent"></div>
+          <div class="ecard-body">
+            <div class="ecard-badge"><i data-lucide="zap" width="10" height="10"></i> Currently Enrolled</div>
+            <div class="ecard-period">2026 — Present</div>
+            <div class="ecard-inst">
+              <div class="inst-logo" id="logo-binus">
+                <img src="./image.png" alt="BINUS"
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="logo-fb binus-fb"><span>BINUS</span><small>UNIVERSITY</small></div>
+              </div>
+              <div>
+                <h3>BINUS University Semarang</h3>
+                <p class="inst-major">Bachelor of Computer Science</p>
+              </div>
+            </div>
+            <p class="ecard-desc">Pursuing a CS degree with focus on algorithms, AI, software engineering, and data
+              structures. Building the future, one commit at a time.</p>
+            <div class="ecard-tags"><span>Algorithms</span><span>AI</span><span>Software Engineering</span><span>Data
+                Structures</span></div>
+            <div class="ecard-toggle">
+              <span class="tgl-dot"></span>
+              <span class="tgl-text">View academic details &amp; achievements</span>
+              <i data-lucide="chevron-down" width="14" height="14"></i>
+            </div>
+          </div>
+          <div class="ecard-details">
+            <div class="ecard-details-inner">
+              <div class="ed-panel">
+                <div class="ed-grid">
+                  <div class="ed-col">
+                    <div class="ed-col-head">
+                      <div class="ed-col-icon ic-a"><i data-lucide="award" width="14" height="14"></i></div>
+                      <h4>Highlights &amp; Activities<small>Extracurriculars &amp; involvement</small></h4>
+                    </div>
+                    <ul>
+                      <li><span class="li-chip">1</span>Freshmen starting university on August 3, 2026 — the journey begins soon!</li>
+                      <li><span class="li-chip">2</span>Eager to dive into coding, explore computer science fundamentals, and connect with the CS community.</li>
+                      <li><span class="li-chip">3</span>Goals: join HIMTI, participate in hackathons, and build impactful real-world projects.</li>
+                    </ul>
+                  </div>
+                  <div class="ed-sep"></div>
+                  <div class="ed-col alt">
+                    <div class="ed-col-head">
+                      <div class="ed-col-icon ic-p"><i data-lucide="star" width="14" height="14"></i></div>
+                      <h4>What's Ahead<small>Plans &amp; expectations for uni life</small></h4>
+                    </div>
+                    <ul>
+                      <li><span class="li-chip">1</span>Master algorithms, data structures, and software engineering principles</li>
+                      <li><span class="li-chip">2</span>Deepen full-stack skills beyond what I built in high school</li>
+                      <li><span class="li-chip">3</span>Contribute to open-source projects and build a strong GitHub portfolio</li>
+                      <li><span class="li-chip">4</span>Explore AI, mobile development, and modern cloud technologies</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SMKN2 -->
+        <div class="edu-card rv" data-card>
+          <div class="ecard-accent smk-accent"></div>
+          <div class="ecard-body">
+            <div class="ecard-period">2023 — 2026</div>
+            <div class="ecard-inst">
+              <div class="inst-logo" id="logo-smk">
+                <img src="./note_0521_222825735.png" alt="SMKN2"
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                <div class="logo-fb smk-fb"><span>SMK N2</span><small>MAGELANG</small></div>
+              </div>
+              <div>
+                <h3>SMK Negeri 2 Kota Magelang</h3>
+                <p class="inst-major">Rekayasa Perangkat Lunak (RPL)</p>
+              </div>
+            </div>
+            <p class="ecard-desc">Where the coding journey truly began. Built a strong foundation in web development,
+              programming logic, and database design.</p>
+            <div class="ecard-tags"><span>Web Dev</span><span>Programming</span><span>Database</span></div>
+            <div class="ecard-toggle">
+              <span class="tgl-dot"></span>
+              <span class="tgl-text">View academic details &amp; achievements</span>
+              <i data-lucide="chevron-down" width="14" height="14"></i>
+            </div>
+          </div>
+          <div class="ecard-details">
+            <div class="ecard-details-inner">
+              <div class="ed-panel">
+                <div class="ed-grid">
+                  <div class="ed-col">
+                    <div class="ed-col-head">
+                      <div class="ed-col-icon ic-a"><i data-lucide="award" width="14" height="14"></i></div>
+                      <h4>Key Achievements<small>Academic milestones &amp; recognition</small></h4>
+                    </div>
+                    <ul>
+                      <li><span class="li-chip">1</span>Developed an automated Student Info &amp; Library System for
+                        final UKK exam.</li>
+                      <li><span class="li-chip">2</span>Graduated with honors in the Software Engineering major (RPL).
+                      </li>
+                      <li><span class="li-chip">3</span>Actively participated in class programming projects and group study sessions.</li>
+                    </ul>
+                  </div>
+                  <div class="ed-sep"></div>
+                  <div class="ed-col alt">
+                    <div class="ed-col-head">
+                      <div class="ed-col-icon ic-p"><i data-lucide="code" width="14" height="14"></i></div>
+                      <h4>Tech &amp; Tools Learned<small>Stack mastered during studies</small></h4>
+                    </div>
+                    <ul>
+                      <li><span class="li-chip">1</span>Web fundamentals — HTML5, CSS3, JavaScript</li>
+                      <li><span class="li-chip">2</span>Server-side scripting with PHP &amp; MySQL</li>
+                      <li><span class="li-chip">3</span>Desktop programming fundamentals (Java, C#)</li>
+                      <li><span class="li-chip">4</span>Version control system basics using Git</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="diag-top d-bg2"></div>
+    <div class="diag-bottom d-bg2"></div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section id="projects" class="s-projects">
+    <div class="proj-orb"></div>
+    <div class="wrap">
+      <div class="sec-label"><i data-lucide="folder-open" width="13" height="13"></i> 04 / Projects</div>
+      <h2 class="sec-h2 rv">Things I've Built</h2>
+      <div class="proj-grid">
+        <div class="pj pj-feat rv">
+          <div class="card-glow"></div>
+          <div class="pj-num">01</div>
+          <div class="pj-ico"><i data-lucide="ticket" width="26" height="26"></i></div>
+          <span class="pj-badge">Featured</span>
+          <h3>Event Ticketing Platform</h3>
+          <p>Full-featured event system with QR check-in, admin dashboard, vouchers &amp; analytics. Built for
+            real-world scale.</p>
+          <div class="pj-tags"><span>PHP</span><span>JavaScript</span><span>MySQL</span></div>
+          <div class="pj-links">
+            <a href="https://github.com/Jason-chl" target="_blank" title="GitHub"><i data-lucide="github" width="15"
+                height="15"></i></a>
+            <a href="http://tixnow.xo.je/" target="_blank" title="Live Demo"><i data-lucide="external-link" width="15"
+                height="15"></i></a>
+          </div>
+        </div>
+        <div class="pj rv">
+          <div class="card-glow"></div>
+          <div class="pj-num">02</div>
+          <div class="pj-ico"><i data-lucide="message-square" width="26" height="26"></i></div>
+          <h3>YapLing — AI Language App</h3>
+          <p>AI-powered language learning with real-time conversations, neo-brutalist dashboard &amp; auth system.</p>
+          <div class="pj-tags"><span>Next.js</span><span>TypeScript</span><span>Node.js</span></div>
+          <div class="pj-links">
+            <a href="https://github.com/Jason-chl" target="_blank" title="GitHub"><i data-lucide="github" width="15"
+                height="15"></i></a>
+          </div>
+        </div>
+        <div class="pj rv">
+          <div class="card-glow"></div>
+          <div class="pj-num">03</div>
+          <div class="pj-ico"><i data-lucide="map" width="26" height="26"></i></div>
+          <h3>OpenStreetMap Route Tracker</h3>
+          <p>Geospatial tracking application utilizing OpenStreetMap API with custom route optimization, real-time
+            telemetry, and interactive maps.</p>
+          <div class="pj-tags"><span>Node.js</span><span>TypeScript</span><span>Tailwind</span><span>shadcn/ui</span>
+          </div>
+          <div class="pj-links">
+            <a href="https://github.com/Jason-chl" target="_blank" title="GitHub"><i data-lucide="github" width="15"
+                height="15"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="diag-top d-bg2"></div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="s-contact">
+    <div class="contact-orb"></div>
+    <div class="wrap">
+      <div class="sec-label center"><i data-lucide="send" width="13" height="13"></i> 05 / Contact</div>
+      <h2 class="sec-h2 center rv">Let's Build<br />Something Great</h2>
+      <p class="sec-sub center rv">Open to projects, internships, and collaborations</p>
+      <div class="ct-layout">
+        <div class="ct-info">
+          <a href="mailto:jasongerard67@gmail.com" class="ct-row rv2"><i data-lucide="mail" width="18" height="18"></i>
+            <div><span>Email</span><strong>jasongerard67@gmail.com</strong></div>
+          </a>
+          <a href="https://github.com/Jason-chl" target="_blank" class="ct-row rv2"><i data-lucide="github" width="18"
+              height="18"></i>
+            <div><span>GitHub</span><strong>github.com/Jason-chl</strong></div>
+          </a>
+          <a href="https://www.linkedin.com/in/jason-atmaja-29201b393/" target="_blank" class="ct-row rv2"><i
+              data-lucide="linkedin" width="18" height="18"></i>
+            <div><span>LinkedIn</span><strong>linkedin.com/in/jason-atmaja</strong></div>
+          </a>
+          <a href="https://www.instagram.com/j.sonnn__/" target="_blank" class="ct-row rv2"><i data-lucide="instagram"
+              width="18" height="18"></i>
+            <div><span>Instagram</span><strong>@j.sonnn__</strong></div>
+          </a>
+          <div class="ct-avail rv2"><span class="avail-dot"></span> Currently open for internship opportunities</div>
+        </div>
+        <form class="ct-form rv" id="ctForm">
+          <div class="fg-row">
+            <div class="fg"><label>Name</label><input type="text" placeholder="John Doe" required /></div>
+            <div class="fg"><label>Email</label><input type="email" placeholder="john@email.com" required /></div>
+          </div>
+          <div class="fg"><label>Message</label><textarea rows="5" placeholder="Let's build something together..."
+              required></textarea></div>
+          <button type="submit" class="cta-main full" id="submitBtn">
+            <i data-lucide="send" width="16" height="16"></i>
+            <span>Send Message</span>
+          </button>
+          <div class="form-success" id="formOk"><i data-lucide="check-circle" width="16" height="16"></i> Sent! I'll
+            reply soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="ft-inner">
+        <a href="#hero" class="logo"><i data-lucide="code-2" width="16" height="16"></i> JGA</a>
+        <p>© 2025 Jason Gerard Atmaja</p>
+        <p class="ft-loc"><i data-lucide="map-pin" width="12" height="12"></i> Magelang → Semarang 🚀</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
